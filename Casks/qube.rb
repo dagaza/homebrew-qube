@@ -1,17 +1,17 @@
 cask "qube" do
-  version "1.3.60"
+  version "1.4.0"
 
   # Native wheels (llama.cpp Metal, onnxruntime, ctranslate2) are architecture
   # specific, so one DMG is shipped per architecture and Homebrew selects the
   # matching download.
   on_arm do
-    sha256 "408c4c78ab6911fb6a24b1b693f81553dc0e05b82e097a3fd84a34ef3d95bff8"
+    sha256 "dfea9c1a9016163bdfcd8e59fdcacbdb386ad7ebe95664f3ee50fc68f5ec23bd"
 
     url "https://github.com/dagaza/Qube/releases/download/v#{version}/Qube-#{version}-arm64.dmg",
         verified: "github.com/dagaza/Qube/"
   end
   on_intel do
-    sha256 "5299abdd2639802e5f0f104c5768c62676b695da3b5fde2d36c5651715be4e3e"
+    sha256 "7dcf7d7e6c2f0209020778448738a471b030122dacb8f1d7ca4f87cbb1d72396"
 
     url "https://github.com/dagaza/Qube/releases/download/v#{version}/Qube-#{version}-x86_64.dmg",
         verified: "github.com/dagaza/Qube/"
